@@ -1,147 +1,203 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>Tasty Bites Restaurant</title>
-    <link rel="stylesheet" href="FastFood.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tasty Bites Restaurant | Fresh food, fast delivery, Cape Town</title>
+<meta name="description" content="Tasty Bites Restaurant in Cape Town: burgers, pizzas, chicken, pies and drinks. Dine in, order for delivery, book a table or plan an event.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-<header>
-    <div class="logo">
-        <h1>Tasty Bites Restaurant</h1>
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand" aria-label="Tasty Bites home">Tasty Bites<small>Restaurant</small></a>
+    <nav class="main-nav" aria-label="Main"><a href="index.html" class="active">Home</a><a href="Menu.html">Menu</a><a href="About.html">About</a><a href="Events.html">Events</a><a href="Contacts.html">Contact</a></nav>
+    <div class="header-cta">
+      <a class="header-phone" href="tel:+27712345678"><i class="fa-solid fa-phone"></i> 071 234 5678</a>
+      <a class="btn btn-orange btn-sm" href="index.html#reserve">Book a Table</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
     </div>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="Menu.html">Menu</a>
-        <a href="About.html">About</a>
-        <a href="Contacts.html">Contact</a>
-    </nav>
-    <button class="call-btn">
-        <i class="fa-solid fa-phone"></i> 071 476 7516
-    </button>
+  </div>
 </header>
 
 <section class="hero">
+  <div class="wrap">
     <div class="hero-text">
-        <h2>Good Food</h2>
-        <h1>GOOD MOOD</h1>
-        <p>Welcome to Tasty Bites Restaurant. We serve delicious meals prepared with fresh ingredients.</p>
+      <span class="eyebrow">Delicious &amp; healthy</span>
+      <h1>Fresh food, made for <em>sharing</em></h1>
+      <p class="lead">Good food, fresh ingredients and flavour worth coming back for. Dine with family and friends, or have today's best deals delivered to your door.</p>
+      <div class="hero-actions">
+        <a class="btn btn-orange" href="Menu.html">Explore Menu</a>
+        <a class="btn btn-ghost" href="#reserve">Book a Table</a>
+      </div>
     </div>
+    <div class="hero-plate">
+      <div class="plate"><img src="https://images.pexels.com/photos/29173110/pexels-photo-29173110.jpeg?auto=compress&cs=tinysrgb&w=1400" onerror="this.onerror=null;this.src='Grilled-Chicken-Chips.jpg'" alt="Grilled chicken with chips and dipping sauce"></div>
+      <div class="hero-badge">25%<br>OFF</div>
+    </div>
+  </div>
+  <span class="scroll-cue">Scroll</span>
 </section>
 
-<section class="features">
-    <div class="feature-box">
-        <i class="fa-solid fa-motorcycle"></i>
-        <h3>Fast Delivery</h3>
-        <p>Fresh food delivered quickly.</p>
+<div class="quick-book wrap">
+  <form id="quickBook" class="reveal">
+    <div><label for="qd">Date</label><input id="qd" name="date" type="date"></div>
+    <div><label for="qt">Time</label><select id="qt" name="time" data-times><option value="">Select time</option></select></div>
+    <div><label for="qg">Guests</label><select id="qg" name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10+</option></select></div>
+    <div><label>Open</label><span style="font-weight:600;display:block;padding:10px 0">Mon - Fri, 9am - 6pm</span></div>
+    <button class="btn btn-orange" type="submit">Find a Table</button>
+  </form>
+</div>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="split-media reveal"><div class="arch-wrap"><div class="arch"><img src="pizza.jpg" alt="Freshly baked pepperoni pizza"></div></div></div>
+    <div class="reveal">
+      <span class="eyebrow">Welcome to Tasty Bites</span>
+      <h2>Great food and excellent service, together</h2>
+      <p>We are passionate about serving delicious meals made from fresh, high-quality ingredients. Our mission is a warm, friendly place where families, friends and colleagues can enjoy unforgettable meals.</p>
+      <ul class="checks">
+        <li><i class="fa-solid fa-circle-check"></i> Fresh, premium ingredients every day</li>
+        <li><i class="fa-solid fa-circle-check"></i> Friendly, professional staff</li>
+        <li><i class="fa-solid fa-circle-check"></i> Safe and secure payments</li>
+      </ul>
+      <div class="stats"><div><strong>10K+</strong><span>Happy customers</span></div><div><strong>500+</strong><span>Dishes daily</span></div><div><strong>5.0/5</strong><span>Customer rating</span></div></div>
+      <a class="btn" href="About.html">Our Story</a>
     </div>
-    <div class="feature-box">
-        <i class="fa-solid fa-award"></i>
-        <h3>Best Quality</h3>
-        <p>Premium ingredients every day.</p>
-    </div>
-    <div class="feature-box">
-        <i class="fa-solid fa-wallet"></i>
-        <h3>Secure Payments</h3>
-        <p>Safe and secure transactions.</p>
-    </div>
+  </div>
 </section>
 
-<section class="stats">
-    <div class="stat-box">
-        <h2>10K+</h2>
-        <p>Happy Customers</p>
+<section class="section soft">
+  <div class="wrap">
+    <div class="section-head reveal"><span class="eyebrow">What we do</span><h2>Dine In, Take Away, Celebrate</h2><div class="divider"><i class="fa-solid fa-utensils"></i></div></div>
+    <div class="cards-3">
+      <article class="service reveal"><div class="icon"><i class="fa-solid fa-utensils"></i></div><h3>Dine In</h3><p>Relax with family and friends. Book a table ahead and we will have it ready.</p><a class="link-arrow" href="#reserve">Book a table <i class="fa-solid fa-arrow-right"></i></a></article>
+      <article class="service reveal"><div class="icon"><i class="fa-solid fa-motorcycle"></i></div><h3>Fast Delivery</h3><p>Fresh food delivered quickly. Build your order online and send it by WhatsApp.</p><a class="link-arrow" href="Menu.html">Order now <i class="fa-solid fa-arrow-right"></i></a></article>
+      <article class="service reveal"><div class="icon"><i class="fa-solid fa-champagne-glasses"></i></div><h3>Events &amp; Catering</h3><p>Birthdays, work lunches and family gatherings, catered the Tasty Bites way.</p><a class="link-arrow" href="Events.html">Plan an event <i class="fa-solid fa-arrow-right"></i></a></article>
     </div>
-    <div class="stat-box">
-        <h2>500+</h2>
-        <p>Dishes Served Daily</p>
-    </div>
-    <div class="stat-box">
-        <h2>5★</h2>
-        <p>Customer Rating</p>
-    </div>
+  </div>
 </section>
 
-<!-- Reviews Section -->
-<section class="reviews">
-    <h2>Rate Your Experience</h2>
-    <div class="average-rating" id="averageRating">
-        <div class="stars-display">
-            <span class="star-empty">☆☆☆☆☆</span>
-            <span class="average-score">0.0</span>
-        </div>
-        <span class="review-count">(0 reviews)</span>
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal"><span class="eyebrow">Today's best deals</span><h2>Our Signature Dishes</h2><p>A few favourites from the menu. Prices in rand.</p><div class="divider"><i class="fa-solid fa-utensils"></i></div></div>
+    <div class="dishes">
+      <article class="dish reveal"><div class="pic"><img src="burger.jpg" alt="Classic Beef Burger" loading="lazy"></div><div class="info"><h3>Classic Beef Burger</h3><p>Grilled beef, lettuce, tomato and special sauce</p><span class="price">R85</span></div></article>
+      <article class="dish reveal"><div class="pic"><img src="pizza.jpg" alt="Pepperoni Pizza" loading="lazy"></div><div class="info"><h3>Pepperoni Pizza</h3><p>Loaded with pepperoni and extra cheese</p><span class="price">R140</span></div></article>
+      <article class="dish reveal"><div class="pic"><img src="Grilled-Chicken-Chips.jpg" alt="Grilled Chicken and Chips" loading="lazy"></div><div class="info"><h3>Grilled Chicken &amp; Chips</h3><p>Juicy grilled chicken with golden fries</p><span class="price">R99</span></div></article>
+      <article class="dish reveal"><div class="pic"><img src="pie.jpg" alt="Steak and Ale Pie" loading="lazy"></div><div class="info"><h3>Steak &amp; Ale Pie</h3><p>Tender beef in rich ale gravy</p><span class="price">R65</span></div></article>
     </div>
-
-    <form id="reviewForm">
-        <div class="form-group">
-            <label for="customerName">Your Name</label>
-            <input type="text" id="customerName" placeholder="e.g., Tumelo" required>
-        </div>
-        <div class="form-group">
-            <label>Your Rating</label>
-            <div class="star-rating">
-                <i class="fa-regular fa-star" data-value="1"></i>
-                <i class="fa-regular fa-star" data-value="2"></i>
-                <i class="fa-regular fa-star" data-value="3"></i>
-                <i class="fa-regular fa-star" data-value="4"></i>
-                <i class="fa-regular fa-star" data-value="5"></i>
-            </div>
-            <input type="hidden" id="ratingValue" value="0" required>
-            <span class="rating-text" id="ratingText">Select a rating</span>
-        </div>
-        <div class="form-group">
-            <label for="reviewText">Your Review</label>
-            <textarea id="reviewText" placeholder="Share your dining experience..." rows="4" maxlength="500" required></textarea>
-            <div class="char-counter"><span id="charCount">0</span> / 500 characters</div>
-        </div>
-        <button type="submit" id="submitBtn"><i class="fa-regular fa-paper-plane"></i> Submit Review</button>
-    </form>
-
-    <div id="successMessage" class="hidden">
-        <i class="fa-regular fa-circle-check"></i>
-        <p>Thank you for your review! </p>
-    </div>
-    <div id="reviewsContainer"></div>
+    <div class="center"><a class="btn btn-outline" href="Menu.html">View Full Menu</a></div>
+  </div>
 </section>
 
-
-<footer>
-    <div class="footer-container">
-        <div class="footer-section">
-            <h3>Tasty Bites Restaurant</h3>
-            <p>Serving delicious meals made with fresh, locally-sourced ingredients since 2010.</p>
-        </div>
-        <div class="footer-section">
-            <h3>Quick Links</h3>
-            <a href="Home.html">Home</a>
-            <a href="Menu.html">Menu</a>
-            <a href="About.html">About Us</a>
-        </div>
-        <div class="footer-section">
-            <h3>Support</h3>
-            <a href="#">Help Center</a>
-            <a href="#">FAQs</a>
-            <a href="#">Report Issue</a>
-        </div>
-        <div class="footer-section">
-            <h3>Contact Us</h3>
-            <p><i class="fas fa-phone"></i> 071 476 7516</p>
-            <p><i class="fas fa-envelope"></i> info@tastybites.com</p>
-            <div class="socials">
-                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
-                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-            </div>
-        </div>
+<section class="band">
+  <div class="wrap split">
+    <div class="reveal on-dark">
+      <span class="eyebrow">Hungry already?</span>
+      <h2>Order online in a minute</h2>
+      <p>Pick your favourites, choose delivery or collection and send your order straight to our WhatsApp. No sign-up needed.</p>
+      <div class="hero-actions"><a class="btn btn-orange" href="Menu.html">Start Your Order</a><a class="btn btn-ghost" href="tel:+27712345678"><i class="fa-solid fa-phone"></i> 071 234 5678</a></div>
     </div>
-    <hr class="footer-divider">
-    <p class="paragraph_footer">© 2026 Tasty Bites Restaurant. All Rights Reserved.</p>
+    <div class="reveal"><div class="round-pic"><img src="MargheritaPizza.jpg" alt="Margherita pizza ready for delivery"></div></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal"><span class="eyebrow">Gallery</span><h2>A Taste of Tasty Bites</h2><div class="divider"><i class="fa-solid fa-camera"></i></div></div>
+    <div class="gallery reveal">
+      <button class="wide" data-full="MargheritaPizza.jpg" data-alt="Margherita pizza"><img src="MargheritaPizza.jpg" alt="Margherita pizza" loading="lazy"></button>
+      <button data-full="Wings.jpg" data-alt="Chicken wings"><img src="Wings.jpg" alt="Chicken wings" loading="lazy"></button>
+      <button class="tall" data-full="cola.jpeg" data-alt="Ice-cold cola"><img src="cola.jpeg" alt="Ice-cold cola" loading="lazy"></button>
+      <button data-full="bbq_chicken.jpg" data-alt="BBQ chicken pizza"><img src="bbq_chicken.jpg" alt="BBQ chicken pizza" loading="lazy"></button>
+      <button class="wide" data-full="Lamb-and-rosemary-pie.jpg" data-alt="Lamb and rosemary pie"><img src="Lamb-and-rosemary-pie.jpg" alt="Lamb and rosemary pie" loading="lazy"></button>
+      <button data-full="milkshake.jpg" data-alt="Milkshake"><img src="milkshake.jpg" alt="Milkshake" loading="lazy"></button>
+      <button data-full="coffee.jpg" data-alt="Fresh coffee"><img src="coffee.jpg" alt="Fresh coffee" loading="lazy"></button>
+      <button class="wide" data-full="FriedChicken.jpg" data-alt="Fried chicken"><img src="FriedChicken.jpg" alt="Fried chicken" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+<div class="lightbox" role="dialog" aria-label="Image preview"><button class="close" aria-label="Close">&times;</button><img alt=""></div>
+
+<section class="section soft" id="reviews">
+  <div class="wrap">
+    <div class="section-head reveal"><span class="eyebrow">Testimonials</span><h2>What Our Guests Say</h2><p>Had a meal with us? Rate your experience and leave a review.</p><div class="divider"><i class="fa-solid fa-star"></i></div></div>
+    <div class="reviews-grid">
+      <div class="card reveal">
+        <div class="average-rating"><div class="stars-display"><span><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i></span><span class="average-score">0.0</span></div><span class="review-count">(0 reviews)</span></div>
+        <form id="reviewForm" class="form">
+          <div class="form-group"><label for="customerName">Your name</label><input type="text" id="customerName" placeholder="e.g., Tumelo" required></div>
+          <div class="form-group"><label>Your rating</label><div class="star-rating"><i class="fa-regular fa-star" data-value="1"></i><i class="fa-regular fa-star" data-value="2"></i><i class="fa-regular fa-star" data-value="3"></i><i class="fa-regular fa-star" data-value="4"></i><i class="fa-regular fa-star" data-value="5"></i></div><span class="rating-text" id="ratingText">Select a rating</span></div>
+          <div class="form-group"><label for="reviewText">Your review</label><textarea id="reviewText" placeholder="Share your dining experience..." rows="4" maxlength="500" required></textarea><div class="char-counter"><span id="charCount">0</span> / 500</div></div>
+          <button type="submit" class="btn btn-block"><i class="fa-regular fa-paper-plane"></i> Submit Review</button>
+          <div id="successMessage"><i class="fa-regular fa-circle-check"></i> Thank you for your review!</div>
+        </form>
+      </div>
+      <div id="reviewsContainer" class="reveal"></div>
+    </div>
+  </div>
+</section>
+<section class="section soft" id="reserve">
+  <div class="wrap">
+    <div class="section-head reveal"><span class="eyebrow">Reservations</span><h2>Book a Table</h2><p>Tell us when you are coming and we will have your table ready.</p><div class="divider"><i class="fa-solid fa-utensils"></i></div></div>
+    <div class="reserve reveal">
+      <div class="reserve-info">
+        <span class="eyebrow">Come hungry</span>
+        <h3>Opening Hours</h3>
+        <ul class="hours"><li><span>Monday - Friday</span><span>9:00 - 18:00</span></li><li><span>Saturday</span><span>Closed</span></li><li><span>Sunday</span><span>Closed</span></li></ul>
+        <div class="contact-line"><i class="fa-solid fa-phone"></i> 071 234 5678</div>
+        <div class="contact-line"><i class="fa-brands fa-whatsapp"></i> WhatsApp us anytime</div>
+        <div class="contact-line"><i class="fa-solid fa-location-dot"></i> 18 Olive Grove Avenue, Rosewood Park, Cape Town</div>
+      </div>
+      <form class="reserve-form form" id="reserveForm">
+        <h3>Reserve Your Table</h3>
+        <p class="sub">Your request opens in WhatsApp so we can confirm it with you.</p>
+        <div class="form-row"><div class="field-wrap"><label for="rname">Full name</label><input id="rname" name="name" required></div><div class="field-wrap"><label for="rphone">Phone</label><input id="rphone" name="phone" type="tel" required></div></div>
+        <div class="form-row"><div class="field-wrap"><label for="rdate">Date</label><input id="rdate" name="date" type="date" required></div><div class="field-wrap"><label for="rtime">Time</label><select id="rtime" name="time" data-times required><option value="">Select time</option></select></div></div>
+        <div class="form-row"><div class="field-wrap"><label for="rguests">Guests</label><select id="rguests" name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10+</option></select></div><div class="field-wrap"><label for="rnotes">Special requests</label><input id="rnotes" name="notes" placeholder="Birthday, high chair..."></div></div>
+        <button class="btn btn-block" type="submit"><i class="fa-brands fa-whatsapp"></i> Request Booking</button>
+        <p class="form-error" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="brand">Tasty Bites<small>Restaurant</small></a>
+        <p>Fresh, flavourful meals served in a welcoming setting.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://wa.me/27712345678" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul><li><a href="index.html">Home</a></li><li><a href="Menu.html">Menu</a></li><li><a href="About.html">About Us</a></li><li><a href="Events.html">Events &amp; Catering</a></li><li><a href="Contacts.html">Contact</a></li><li><a href="index.html#reserve">Book a Table</a></li></ul>
+      </div>
+      <div>
+        <h4>Opening Hours</h4>
+        <ul class="footer-hours"><li><span>Mon - Fri</span><span>9:00 - 18:00</span></li><li><span>Saturday</span><span>Closed</span></li><li><span>Sunday</span><span>Closed</span></li></ul>
+      </div>
+      <div>
+        <h4>Find Us</h4>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-location-dot"></i><span>18 Olive Grove Avenue, Rosewood Park, Cape Town, 8001</span></li>
+          <li><i class="fa-solid fa-phone"></i><a href="tel:+27712345678">071 234 5678</a></li>
+          <li><i class="fa-solid fa-envelope"></i><a href="mailto:info@tastybites.com">info@tastybites.com</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">&copy; 2026 Tasty Bites Restaurant. All Rights Reserved.<br><small>Grilled chicken photo: Kunal Lakhotia via Pexels</small></div>
 </footer>
-
-<script src="FastFood.js"></script>
+<a class="float-wa" href="https://wa.me/27712345678" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+<button class="to-top" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+<script src="app.js"></script>
 </body>
 </html>

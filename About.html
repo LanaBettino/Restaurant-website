@@ -1,98 +1,109 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>Tasty Bites Restaurant - About</title>
-    <link rel="stylesheet" href="FastFood.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | Tasty Bites Restaurant</title>
+<meta name="description" content="The story behind Tasty Bites Restaurant: fresh ingredients, friendly service and food worth coming back for.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-<header>
-    <div class="logo">
-        <h1>Tasty Bites Restaurant</h1>
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand" aria-label="Tasty Bites home">Tasty Bites<small>Restaurant</small></a>
+    <nav class="main-nav" aria-label="Main"><a href="index.html">Home</a><a href="Menu.html">Menu</a><a href="About.html" class="active">About</a><a href="Events.html">Events</a><a href="Contacts.html">Contact</a></nav>
+    <div class="header-cta">
+      <a class="header-phone" href="tel:+27712345678"><i class="fa-solid fa-phone"></i> 071 234 5678</a>
+      <a class="btn btn-orange btn-sm" href="index.html#reserve">Book a Table</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
     </div>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="Menu.html">Menu</a>
-        <a href="About.html">About</a>
-        <a href="Contacts.html">Contact</a>
-    </nav>
-    <button class="call-btn">
-        <i class="fa-solid fa-phone"></i> 071 476 7516
-    </button>
+  </div>
 </header>
-
-<section class="about">
-    <h1>About Us</h1>
-    <p>Welcome to <strong>Tasty Bites Restaurant</strong>, where great food and excellent service come together. We are passionate about serving delicious meals made from fresh, high-quality ingredients.</p>
-    <p>Since our establishment, our mission has been to provide a warm, friendly environment where families, friends, and colleagues can enjoy unforgettable dining experiences.</p>
-    <p>Our menu offers a variety of dishes, from traditional favorites to modern specialties, all prepared with care by our experienced chefs.</p>
-    <h2>Our Mission</h2>
-    <p>To provide exceptional food, outstanding service, and a memorable dining experience for every customer.</p>
-    <h2>Why Choose Us?</h2>
-    <ul>
-        <li>Fresh and quality ingredients</li>
-        <li>Friendly and professional staff</li>
-        <li>Affordable prices</li>
-        <li>Clean and comfortable environment</li>
-        <li>Fast and reliable service</li>
-    </ul>
+<section class="page-banner">
+  <div class="wrap">
+    <span class="eyebrow">Our story</span>
+    <h1>About Tasty Bites</h1>
+    <p>Great food and excellent service come together in everything we do.</p>
+    <div class="crumbs"><a href="index.html">Home</a> &nbsp;/&nbsp; About</div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap split">
+    <div class="reveal">
+      <span class="eyebrow">Welcome</span>
+      <h2>Food made with care, served with a smile</h2>
+      <p>Welcome to <strong>Tasty Bites Restaurant</strong>, where great food and excellent service come together. We are passionate about serving delicious meals made from fresh, high-quality ingredients.</p>
+      <p>Since our establishment, our mission has been to provide a warm, friendly environment where families, friends, and colleagues can enjoy unforgettable dining experiences.</p>
+      <p>Our menu offers a variety of dishes, from traditional favourites to modern specialties, all prepared with care by our experienced chefs.</p>
+      <a class="btn" href="Menu.html">See the Menu</a>
+    </div>
+    <div class="split-media reveal"><div class="arch-wrap"><div class="arch"><img src="Grilled-Chicken-Chips.jpg" alt="Grilled chicken with chips"></div></div></div>
+  </div>
+</section>
+<section class="section soft">
+  <div class="wrap split reverse">
+    <div class="split-media reveal"><div class="arch-wrap"><div class="arch"><img src="BaconBurger.jpg" alt="Bacon cheeseburger"></div></div></div>
+    <div class="reveal">
+      <span class="eyebrow">Our mission</span>
+      <h2>Exceptional food, outstanding service</h2>
+      <p>To provide exceptional food, outstanding service, and a memorable dining experience for every customer.</p>
+      <h3 style="font-family:var(--serif);margin:22px 0 4px">Why choose us?</h3>
+      <ul class="checks">
+        <li><i class="fa-solid fa-circle-check"></i> Fresh and quality ingredients</li>
+        <li><i class="fa-solid fa-circle-check"></i> Friendly and professional staff</li>
+        <li><i class="fa-solid fa-circle-check"></i> Affordable prices</li>
+        <li><i class="fa-solid fa-circle-check"></i> Clean and comfortable environment</li>
+        <li><i class="fa-solid fa-circle-check"></i> Fast and reliable service</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <div class="cards-3">
+      <article class="service reveal"><div class="icon"><i class="fa-solid fa-motorcycle"></i></div><h3>Fast Delivery</h3><p>Fresh food delivered quickly.</p></article>
+      <article class="service reveal"><div class="icon"><i class="fa-solid fa-award"></i></div><h3>Best Quality</h3><p>Premium ingredients every day.</p></article>
+      <article class="service reveal"><div class="icon"><i class="fa-solid fa-wallet"></i></div><h3>Secure Payments</h3><p>Safe and secure transactions.</p></article>
+    </div>
+    <div class="center"><a class="btn btn-orange" href="index.html#reserve">Book a Table</a></div>
+  </div>
 </section>
 
-<section class="features">
-    <div class="feature-box">
-        <i class="fa-solid fa-motorcycle"></i>
-        <h3>Fast Delivery</h3>
-        <p>Fresh food delivered quickly.</p>
-    </div>
-    <div class="feature-box">
-        <i class="fa-solid fa-award"></i>
-        <h3>Best Quality</h3>
-        <p>Premium ingredients every day.</p>
-    </div>
-    <div class="feature-box">
-        <i class="fa-solid fa-wallet"></i>
-        <h3>Secure Payments</h3>
-        <p>Safe and secure transactions.</p>
-    </div>
-</section>
-
-<!-- UNIFIED FOOTER -->
-<footer>
-    <div class="footer-container">
-        <div class="footer-section">
-            <h3>Tasty Bites Restaurant</h3>
-            <p>Serving delicious meals made with fresh, locally-sourced ingredients since 2010.</p>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="brand">Tasty Bites<small>Restaurant</small></a>
+        <p>Fresh, flavourful meals served in a welcoming setting.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://wa.me/27712345678" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
         </div>
-        <div class="footer-section">
-            <h3>Quick Links</h3>
-            <a href="Home.html">Home</a>
-            <a href="Menu.html">Menu</a>
-            <a href="About.html">About Us</a>
-        </div>
-        <div class="footer-section">
-            <h3>Support</h3>
-            <a href="#">Help Center</a>
-            <a href="#">FAQs</a>
-            <a href="#">Report Issue</a>
-        </div>
-        <div class="footer-section">
-            <h3>Contact Us</h3>
-            <p><i class="fas fa-phone"></i> 071 476 7516</p>
-            <p><i class="fas fa-envelope"></i> info@tastybites.com</p>
-            <div class="socials">
-                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
-                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-            </div>
-        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul><li><a href="index.html">Home</a></li><li><a href="Menu.html">Menu</a></li><li><a href="About.html">About Us</a></li><li><a href="Events.html">Events &amp; Catering</a></li><li><a href="Contacts.html">Contact</a></li><li><a href="index.html#reserve">Book a Table</a></li></ul>
+      </div>
+      <div>
+        <h4>Opening Hours</h4>
+        <ul class="footer-hours"><li><span>Mon - Fri</span><span>9:00 - 18:00</span></li><li><span>Saturday</span><span>Closed</span></li><li><span>Sunday</span><span>Closed</span></li></ul>
+      </div>
+      <div>
+        <h4>Find Us</h4>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-location-dot"></i><span>18 Olive Grove Avenue, Rosewood Park, Cape Town, 8001</span></li>
+          <li><i class="fa-solid fa-phone"></i><a href="tel:+27712345678">071 234 5678</a></li>
+          <li><i class="fa-solid fa-envelope"></i><a href="mailto:info@tastybites.com">info@tastybites.com</a></li>
+        </ul>
+      </div>
     </div>
-    <hr class="footer-divider">
-    <p class="paragraph_footer">© 2026 Tasty Bites Restaurant. All Rights Reserved.</p>
+  </div>
+  <div class="footer-bottom">&copy; 2026 Tasty Bites Restaurant. All Rights Reserved.<br><small>Grilled chicken photo: Kunal Lakhotia via Pexels</small></div>
 </footer>
-
-<script src="FastFood.js"></script>
+<a class="float-wa" href="https://wa.me/27712345678" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+<button class="to-top" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+<script src="app.js"></script>
 </body>
 </html>

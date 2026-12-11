@@ -1,93 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>Tasty Bites Restaurant - Contact</title>
-    <link rel="stylesheet" href="FastFood.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Tasty Bites Restaurant</title>
+<meta name="description" content="Contact Tasty Bites Restaurant in Cape Town: phone, WhatsApp, email, opening hours and map.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-<header>
-    <div class="logo">
-        <h1>Tasty Bites Restaurant</h1>
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand" aria-label="Tasty Bites home">Tasty Bites<small>Restaurant</small></a>
+    <nav class="main-nav" aria-label="Main"><a href="index.html">Home</a><a href="Menu.html">Menu</a><a href="About.html">About</a><a href="Events.html">Events</a><a href="Contacts.html" class="active">Contact</a></nav>
+    <div class="header-cta">
+      <a class="header-phone" href="tel:+27712345678"><i class="fa-solid fa-phone"></i> 071 234 5678</a>
+      <a class="btn btn-orange btn-sm" href="index.html#reserve">Book a Table</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
     </div>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="Menu.html">Menu</a>
-        <a href="About.html">About</a>
-        <a href="Contacts.html">Contact</a>
-    </nav>
-    <button class="call-btn">
-        <i class="fa-solid fa-phone"></i> 071 476 7516
-    </button>
+  </div>
 </header>
-
-<section class="hero" style="min-height:30vh; padding:5% 6%;">
-    <div class="hero-text">
-        <h1 style="font-size:clamp(2rem,8vw,3.5rem);">Contact Us</h1>
-        <p>We'd love to hear from you. Whether you have a question, feedback, or need support, our team is here to help.</p>
+<section class="page-banner">
+  <div class="wrap">
+    <span class="eyebrow">Get in touch</span>
+    <h1>Contact Us</h1>
+    <p>We'd love to hear from you. Whether you have a question or feedback, our team is here to help.</p>
+    <div class="crumbs"><a href="index.html">Home</a> &nbsp;/&nbsp; Contact</div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap contact-grid">
+    <div class="card form reveal">
+      <h3 style="font-family:var(--serif);font-size:1.8rem;margin-bottom:18px">Send Us a Message</h3>
+      <form id="contactForm">
+        <div class="field-wrap"><label for="cn">Your name</label><input id="cn" name="name" required></div>
+        <div class="field-wrap"><label for="ce">Your email</label><input id="ce" name="email" type="email" required></div>
+        <div class="field-wrap"><label for="cm">Your message</label><textarea id="cm" name="message" rows="6" required></textarea></div>
+        <button class="btn btn-block" type="submit"><i class="fa-brands fa-whatsapp"></i> Send Message</button>
+      </form>
+      <p id="result" class="form-note" role="status"></p>
     </div>
+    <div class="reveal">
+      <ul class="info-list">
+        <li><i class="fa-solid fa-location-dot"></i><div><strong>Address</strong><span>18 Olive Grove Avenue, Rosewood Park, Cape Town, 8001, South Africa</span></div></li>
+        <li><i class="fa-solid fa-phone"></i><div><strong>Phone</strong><span><a href="tel:+27712345678">+27 71 234 5678</a></span></div></li>
+        <li><i class="fa-solid fa-envelope"></i><div><strong>Email</strong><span><a href="mailto:info@tastybites.com">info@tastybites.com</a></span></div></li>
+        <li><i class="fa-regular fa-clock"></i><div><strong>Hours</strong><span>Mon - Fri: 9:00 AM - 6:00 PM</span></div></li>
+      </ul>
+      <div class="map location-card"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><h3>Rosewood Park</h3><p>18 Olive Grove Avenue, Cape Town, Western Cape</p></div>
+    </div>
+  </div>
+</section>
+<section class="section soft" id="reserve">
+  <div class="wrap">
+    <div class="section-head reveal"><span class="eyebrow">Reservations</span><h2>Book a Table</h2><p>Tell us when you are coming and we will have your table ready.</p><div class="divider"><i class="fa-solid fa-utensils"></i></div></div>
+    <div class="reserve reveal">
+      <div class="reserve-info">
+        <span class="eyebrow">Come hungry</span>
+        <h3>Opening Hours</h3>
+        <ul class="hours"><li><span>Monday - Friday</span><span>9:00 - 18:00</span></li><li><span>Saturday</span><span>Closed</span></li><li><span>Sunday</span><span>Closed</span></li></ul>
+        <div class="contact-line"><i class="fa-solid fa-phone"></i> 071 234 5678</div>
+        <div class="contact-line"><i class="fa-brands fa-whatsapp"></i> WhatsApp us anytime</div>
+        <div class="contact-line"><i class="fa-solid fa-location-dot"></i> 18 Olive Grove Avenue, Rosewood Park, Cape Town</div>
+      </div>
+      <form class="reserve-form form" id="reserveForm">
+        <h3>Reserve Your Table</h3>
+        <p class="sub">Your request opens in WhatsApp so we can confirm it with you.</p>
+        <div class="form-row"><div class="field-wrap"><label for="rname">Full name</label><input id="rname" name="name" required></div><div class="field-wrap"><label for="rphone">Phone</label><input id="rphone" name="phone" type="tel" required></div></div>
+        <div class="form-row"><div class="field-wrap"><label for="rdate">Date</label><input id="rdate" name="date" type="date" required></div><div class="field-wrap"><label for="rtime">Time</label><select id="rtime" name="time" data-times required><option value="">Select time</option></select></div></div>
+        <div class="form-row"><div class="field-wrap"><label for="rguests">Guests</label><select id="rguests" name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10+</option></select></div><div class="field-wrap"><label for="rnotes">Special requests</label><input id="rnotes" name="notes" placeholder="Birthday, high chair..."></div></div>
+        <button class="btn btn-block" type="submit"><i class="fa-brands fa-whatsapp"></i> Request Booking</button>
+        <p class="form-error" role="status"></p>
+      </form>
+    </div>
+  </div>
 </section>
 
-<section class="contact-container">
-    <div class="contact-form">
-        <h2>Send Us a Message</h2>
-        <form id="contactForm">
-            <input type="text" id="customerName" placeholder="Your Name">
-            <input type="email" id="email" placeholder="Your Email">
-            <textarea id="message" placeholder="Your Message"></textarea>
-            <button type="submit">Send Message</button>
-        </form>
-        <p id="result"></p>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="brand">Tasty Bites<small>Restaurant</small></a>
+        <p>Fresh, flavourful meals served in a welcoming setting.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://wa.me/27712345678" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul><li><a href="index.html">Home</a></li><li><a href="Menu.html">Menu</a></li><li><a href="About.html">About Us</a></li><li><a href="Events.html">Events &amp; Catering</a></li><li><a href="Contacts.html">Contact</a></li><li><a href="index.html#reserve">Book a Table</a></li></ul>
+      </div>
+      <div>
+        <h4>Opening Hours</h4>
+        <ul class="footer-hours"><li><span>Mon - Fri</span><span>9:00 - 18:00</span></li><li><span>Saturday</span><span>Closed</span></li><li><span>Sunday</span><span>Closed</span></li></ul>
+      </div>
+      <div>
+        <h4>Find Us</h4>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-location-dot"></i><span>18 Olive Grove Avenue, Rosewood Park, Cape Town, 8001</span></li>
+          <li><i class="fa-solid fa-phone"></i><a href="tel:+27712345678">071 234 5678</a></li>
+          <li><i class="fa-solid fa-envelope"></i><a href="mailto:info@tastybites.com">info@tastybites.com</a></li>
+        </ul>
+      </div>
     </div>
-    <div class="contact-info">
-        <h2>Contact Information</h2>
-        <p><strong>Address:</strong><br>Charity St, Block W, Soshanguve, 0152 Pretoria, South Africa</p>
-        <p><strong>Phone:</strong><br>+27 71 476 7516</p>
-        <p><strong>Email:</strong><br>Lefajunior221@gmail.com</p>
-        <p><strong>Hours:</strong><br>Mon - Fri: 9:00 AM - 6:00 PM</p>
-        <div class="map">
-            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3602.610325427574!2d28.12081863!3d-25.45128818!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1ebfc77d1ba0b7eb%3A0xe06d887ec546633c!2sJ%20%26%20M%20TUCK%20SHOP%20%26%20TAVERN!5e0!3m2!1sen!2sza!4v1781126147333!5m2!1sen!2sza" width="100%" height="300" style="border:0; border-radius:10px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-        </div>
-    </div>
-</section>
-
-<!-- UNIFIED FOOTER -->
-<footer>
-    <div class="footer-container">
-        <div class="footer-section">
-            <h3>Tasty Bites Restaurant</h3>
-            <p>Serving delicious meals made with fresh, locally-sourced ingredients since 2010.</p>
-        </div>
-        <div class="footer-section">
-            <h3>Quick Links</h3>
-            <a href="Home.html">Home</a>
-            <a href="Menu.html">Menu</a>
-            <a href="About.html">About Us</a>
-        </div>
-        <div class="footer-section">
-            <h3>Support</h3>
-            <a href="#">Help Center</a>
-            <a href="#">FAQs</a>
-            <a href="#">Report Issue</a>
-        </div>
-        <div class="footer-section">
-            <h3>Contact Us</h3>
-            <p><i class="fas fa-phone"></i> 071 476 7516</p>
-            <p><i class="fas fa-envelope"></i> info@tastybites.com</p>
-            <div class="socials">
-                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
-                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-            </div>
-        </div>
-    </div>
-    <hr class="footer-divider">
-    <p class="paragraph_footer">© 2026 Tasty Bites Restaurant. All Rights Reserved.</p>
+  </div>
+  <div class="footer-bottom">&copy; 2026 Tasty Bites Restaurant. All Rights Reserved.<br><small>Grilled chicken photo: Kunal Lakhotia via Pexels</small></div>
 </footer>
-
-<script src="FastFood.js"></script>
+<a class="float-wa" href="https://wa.me/27712345678" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+<button class="to-top" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+<script src="app.js"></script>
 </body>
 </html>
