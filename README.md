@@ -41,13 +41,5 @@ This is a responsive restaurant website created using HTML, CSS, and JavaScript.
 * Payment integration
 * Database support
 
-## Author
 
-Created by: Lefa mamba && Tumelo Mkgotho
 
-## Contact
-
-Email: [lefajunior221@gmail.com](mailto:lefajunior221@gmail.com)  / 
-       [mokgothotumelo79@gmail.com](mailto:mokgothotumelo79@gmail.com)
-      
-Phone: +27 71 476 7516 / +27 67 366 6047
